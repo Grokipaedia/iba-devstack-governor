@@ -1,0 +1,5 @@
+
+### 2. `requirements.txt`
+
+```txt
+# No new dependencies — uses existing dev stack + IBA core
